@@ -113,6 +113,8 @@ CNNs also reduce the need for manual feature engineering.
 ## Human Validation
 Human inspectors should review uncertain predictions before final approval.
 
+Business KPIs such as defect reduction rate, inspection speed, and production efficiency can be monitored to measure AI system impact.
+
 ---
 
 # Task 7: Responsible AI Considerations
